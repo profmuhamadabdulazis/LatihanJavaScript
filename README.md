@@ -1,0 +1,2 @@
+# LatihanJavaScript
+Belajar JavaScript Dasar
